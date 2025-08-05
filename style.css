@@ -1,0 +1,29 @@
+
+body {
+    font-family: 'Comic Sans MS', cursive;
+    background-color: #FF6347;
+    color: #FFD700;
+    margin: 0;
+    padding: 0;
+}
+.hero {
+    background-color: #40E0D0;
+    color: #FF6347;
+    padding: 40px;
+    text-align: center;
+}
+section {
+    padding: 20px;
+}
+button {
+    background-color: #FFD700;
+    color: #FF6347;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+form input {
+    padding: 5px;
+    margin: 5px 0;
+}
